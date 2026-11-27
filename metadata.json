@@ -1,0 +1,6 @@
+{
+  "name": "Rapot Digital Bintang Cendekia",
+  "description": "Sistem rapot digital, analisis performa kesamaptaan jasmani (Garjas), dan sinkronisasi nilai otomatis dengan Google Sheets untuk pelatih Bintang Cendekia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
